@@ -16,7 +16,8 @@
 ## 1.2 BASIC SURVEY AND REQUIREMENTS
    Table 2:Observation from literature survey
 |SL.NO|OBSERVATION FROM SURVEY|REQUIREMENTS|
-|-----|-----------------------|------------
+ 
+|-----|-----------------------|------------|
 |1|No of board to be taken| The machine should be clean 2 to 3 board at a time|
 |2|Weight of the Machine|Its weight is near about 2 to 3 kg|
 |3|Machine should work on power battery or switch board|The machine should work on power battery only|
@@ -52,5 +53,11 @@
      Table 5:Identified functions
 |SL.No|Functions|
 |-----|---------|
-
+|1| Easy transpostable|
+|2.|less manual work|
+|3.|Time saving poject|
+|4.|poratable in size|
+|5.|Easy and fast operation with maximum wiping area|
+|6.|problem of dust can be reduce|
+|7.|
 
