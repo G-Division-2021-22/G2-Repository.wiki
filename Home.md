@@ -5,4 +5,5 @@ Welcome to the Activity-1 wiki!
 |Prathamesh vantamutte|Chikkodi|![](https://github.com/G2eekle/Activity-1/blob/main/PRATHMESH.jpg)      |Sports|CONTACT-8095755097|
 |Amit hadimani|Mudalagi|   ![](https://github.com/G2eekle/Activity-1/blob/main/AMIT.jpg)     |Drawing|CONTACT NO-7204854198|
 |Pallavi autade|Vijaypura|   ![](https://github.com/G2eekle/Activity-1/blob/main/P.jpg)    |writing stories|CONTACT NO-6360432321|
+|Kunal Sinai Khandeparkar|Ponda-Goa|          |Swimming |Contact no-9527681851|
 
