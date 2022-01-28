@@ -59,5 +59,8 @@
 |4.|poratable in size|
 |5.|Easy and fast operation with maximum wiping area|
 |6.|problem of dust can be reduce|
-|7.|
-
+|7.|increase engagement|
+## problem definition version 1.3:-
+ To Desing and develop a board cleaning system which can overcome the problem related to chalk dust,
+discomfort for the teacher and wastage of time while erasing the board desing a low cost and user friendly
+whiteboard cleaner machine the purpose is to make the movement of the machine accurate even if it has been used multiple times ,machine work faster and smoothly. 
