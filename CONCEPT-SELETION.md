@@ -17,6 +17,7 @@ CONCEPT DESIGN 1:
 
 
 CONCEPT DESIGN 2:
+|![](https://github.com/G-Division-2021-22/G2-Repository/blob/main/d2.jpeg)|
 
 
 CONCEPT DESIGN 3:
