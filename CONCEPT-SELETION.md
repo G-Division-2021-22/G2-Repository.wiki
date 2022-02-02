@@ -13,6 +13,7 @@
 ||||1|0|38|
 
 CONCEPT DESIGN 1:
+|![](https://github.com/G-Division-2021-22/G2-Repository/blob/main/d1.jpeg)|
 
 
 CONCEPT DESIGN 2:
