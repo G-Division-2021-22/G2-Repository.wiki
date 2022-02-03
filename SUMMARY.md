@@ -40,7 +40,7 @@ And the sensors which is connected to the arduino board helps to sense the dista
 7.motors
 
 
-#  conclusion:-
+# conclusion:-
 
  
 In new era of technology, people want something new in their life. they want every single thing they look 
