@@ -8,10 +8,6 @@ used now a days
 ## working process
 Automatic white board cleaner
 
-This white board cleaner is based on magnet and sensors though which it gives a different working view.
-The types with are attached to the dc motor helps it to move all around the white board. 
-And the sensors which is connected to the arduino board helps to sense the distance and will help to clean the board properly
- The duster placement is done in such a way that it will clean in a proper path.
 
 # Advantages
 
