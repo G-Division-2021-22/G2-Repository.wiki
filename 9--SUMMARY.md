@@ -5,8 +5,7 @@ It is the system that generally used to clean the whiteboard automatically with 
 By the use of this automatic system we can save our time and energy .It is a new technology that is generally
 used now a days 
 
-## working process
-Automatic white board cleaner
+
 
 
 # Advantages
